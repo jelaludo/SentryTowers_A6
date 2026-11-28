@@ -22,16 +22,21 @@ export function buildColonyModule(kind,lod){
   const pos=[];for(let i=0;i<n/2;i++){const a=i*Math.PI/(n/2),b=(i+1)*Math.PI/(n/2);const p=[[-half,8.8+2*Math.sin(a),2*Math.cos(a)],[half,8.8+2*Math.sin(a),2*Math.cos(a)],[-half,8.8+2*Math.sin(b),2*Math.cos(b)],[half,8.8+2*Math.sin(b),2*Math.cos(b)]];for(const j of [0,1,2,1,3,2])pos.push(...p[j]);}const g=new T.BufferGeometry();g.setAttribute('position',new T.Float32BufferAttribute(pos,3));g.computeVertexNormals();add(g,far?C.cyan:C.white,[0,0,0],[0,0,0],far?'BODY':'GLASS');
   socket('SOCKET_LINK_W',[-half,9.7,0],[-1,0,0],'hallway');socket('SOCKET_LINK_E',[half,9.7,0],[1,0,0],'hallway');
  }else{
-  cyl(14.6,1.2,[0,.6,0],C.dark);cyl(14.2,.2,[0,1.3,0],C.white);ring(14.25,1.44,C.steel);
+  // Cylinder whose top is only the ring outside `opening`; the part seated in the opening forms the rest of the top, so upward faces never stack (1–3 cm stacks z-fought at range).
+  function openTopCyl(r,h,y,opening,c){add(new T.CylinderGeometry(r,r,h,n,1,true),c,[0,y,0]);add(new T.CircleGeometry(r,n),c,[0,y-h/2,0],[Math.PI/2,0,0]);add(new T.RingGeometry(opening,r,n),c,[0,y+h/2,0],[-Math.PI/2,0,0]);}
+  const roleAccent={habitat:0xe5b878,research:0x71bbd4,power:0xeb964e,logistics:0xa2b68c}[kind];
+  if(roleAccent)openTopCyl(14.6,1.2,.6,14.35,C.dark);else cyl(14.6,1.2,[0,.6,0],C.dark);
+  cyl(14.2,.2,[0,1.3,0],C.white);ring(14.25,1.44,C.steel);
   cyl(2.4,12,[0,7.4,0],C.white);cyl(2.55,.3,[0,11.9,0],C.dark);
   // A slim mast carries a thin deck; a yawing fork tilts the whole canonical sentry.
   cyl(3,.3,[0,13.35,0],C.dark);
   cyl(.65,18.5,[0,22.65,0],C.white);
   cyl(.83,.24,[0,13.6,0],C.steel);cyl(.83,.24,[0,31.7,0],C.steel);
-  cyl(LAYOUT.padRadius,LAYOUT.platformThickness,[0,31.91,0],C.dark);
-  cyl(1.95,.025,[0,32.0125,0],C.steel);
-  // Deck markings are flush strips, with no raised rim in the firing path.
-  for(let i=0;i<8;i++){const a=i*Math.PI/4;box([.22,.012,.12],[1.95*Math.cos(a),32.035,1.95*Math.sin(a)],C.amber);}
+  openTopCyl(LAYOUT.padRadius,LAYOUT.platformThickness,LAYOUT.platformHeight-LAYOUT.platformThickness/2,1.95,C.dark);
+  // The deck top is one flush layer at 32 m: a steel bearing disc fills the pad opening and eight radial amber strips are inlaid in it, so nothing stacks and no rim rises into the firing path. Strips sit 1 cm off their bearing line so opposite strips share no edge line (collinear edges triangulated into zero-area slivers).
+  const disc=new T.Shape(Array.from({length:n},(_,i)=>{const a=i/n*(Math.PI*2);return new T.Vector2(1.95*Math.cos(a),1.95*Math.sin(a));}));
+  for(let i=0;i<8;i++){const a=i*Math.PI/4,c=Math.cos(a),s=Math.sin(a),strip=[[-.11,-.05],[.11,-.05],[.11,.07],[-.11,.07]].map(([u,v])=>new T.Vector2((1.8+u)*c-v*s,(1.8+u)*s+v*c));add(new T.ShapeGeometry(new T.Shape(strip)),C.amber,[0,LAYOUT.platformHeight,0],[-Math.PI/2,0,0]);disc.holes.push(new T.Path(strip));}
+  add(new T.ShapeGeometry(disc),C.steel,[0,LAYOUT.platformHeight,0],[-Math.PI/2,0,0]);
   const yaw=new T.Group();yaw.name='MOUNT_YAW';yaw.position.y=32;root.add(yaw);
   const cradle=new T.Group();cradle.name='CRADLE_PITCH';cradle.position.y=3.6;yaw.add(cradle);
   yaw.userData={role:far?'lookup_only':'engine_pivot',axis:'+Y',range_deg:[-180,180]};
@@ -57,14 +62,14 @@ export function buildColonyModule(kind,lod){
   for(const y of [3.5,11.9,12.6])ring(r(y)+.035,y,C.steel);
   for(const [id,dx,dz] of [['E',1,0],['W',-1,0],['N',0,1],['S',0,-1]]){
    const width=dx?[7,.4,4.4]:[4.4,.4,7];box(width,[dx*10.5,7.7,dz*10.5],C.dark);
-   for(const t of [-2.05,2.05])box(dx?[7,4.2,.22]:[.22,4.2,7],[dx*10.5+(dz?t:0),9.8,dz*10.5+(dx?t:0)],C.white);
+   // Side walls stand between the floor top (7.9 m) and roof underside (11.69 m); the old 1 cm overlap with the roof top z-fought.
+   for(const t of [-2.05,2.05])box(dx?[7,3.79,.22]:[.22,3.79,7],[dx*10.5+(dz?t:0),9.795,dz*10.5+(dx?t:0)],C.white);
    box(dx?[7,.22,4.4]:[4.4,.22,7],[dx*10.5,11.8,dz*10.5],C.white);
    socket('SOCKET_LINK_'+id,[dx*14,9.7,dz*14],[dx,0,dz],'hallway');
    if(!far)box(dx?[.12,3.7,3.8]:[3.8,3.7,.12],[dx*14.15,9.8,dz*14.15],C.dark,'PORT_CAP_'+id);
-   // Mezzanine walkways join each port to central lift core.
-   if(!far)box(dx?[10,.2,2.4]:[2.4,.2,10],[dx*7,7.8,dz*7],C.steel);
+   // Mezzanine walkways join the central lift core to each port floor, ending at its inner edge (7 m) so the shared 7.9 m walking surface is never coplanar.
+   if(!far)box(dx?[5,.2,2.4]:[2.4,.2,5],[dx*4.5,7.8,dz*4.5],C.steel);
   }
-  const roleAccent={habitat:0xe5b878,research:0x71bbd4,power:0xeb964e,logistics:0xa2b68c}[kind];
   if(roleAccent){cyl(14.35,.16,[0,1.15,0],roleAccent);for(let i=0;i<4;i++){const a=Math.PI/4+i*Math.PI/2;box([.65,.8,.65],[12.9*Math.cos(a),2,12.9*Math.sin(a)],roleAccent);}}
   if(!far){
    box([1.5,4.8,.2],[0,3.8,2.48],C.dark);box([1.5,.14,.2],[0,6.4,2.6],C.cyan);

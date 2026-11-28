@@ -1325,8 +1325,8 @@
   "errors": [],
   "mechanical": {
     "min_moving_geometry_y_m": 32.99135089253574,
-    "deck_highest_marking_m": 32.041,
-    "minimum_vertical_clearance_m": 0.9503508925357451,
+    "deck_highest_marking_m": 32,
+    "minimum_vertical_clearance_m": 0.9913508925357419,
     "scope": "Bearing collars intentionally contact the cradle at its pivot. Exact transformed vertex heights at sampled depressions; gun and cradle versus deck. Fork inner faces x=±1.24 m, cradle max |x|=1.20 m and gun max |x|=0.80 m, leaving 0.04 m cradle-side clearance at rest and yaw."
   },
   "summary": {
@@ -1339,8 +1339,8 @@
     "maximum_max_clear_depression_deg": 68
   },
   "source_sha256": {
-    "biosphere_d0_lod0.glb": "8219e2a1292119f301235f55218ca13e74a8a707f21f30267ad45d3a4fb3dc45",
-    "fabrication_d0_lod0.glb": "f0d160c07b46cba1d56022585db4c92fd61762a3c4353771b53ee9dcf2cf74d3",
+    "biosphere_d0_lod0.glb": "5c94546af039a29034ae2ca801fd340fb829bbab19b80232bf3912fd190e33f0",
+    "fabrication_d0_lod0.glb": "e328b21e6603200359c8e19d9d9a5d65378e947269e74147b631178aa998b87a",
     "bridge_d0_lod0.glb": "cd55b1f854e8235b275aa5fd21dfe929a6e7e2210eded45422a5eb55bf51e0bd",
     "../sentries/lod1/railgun_t3_d0.glb": "ee3bcf50556e47b645ab835e751e56c471819f6d9af7f1aa95c66950dd84546e"
   }

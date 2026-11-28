@@ -3,25 +3,25 @@
   "tiers": [
     {
       "lod": 0,
-      "triangles": 254978,
+      "triangles": 253904,
       "draw_calls": 462,
-      "unique_model_bytes": 7536032,
+      "unique_model_bytes": 7484776,
       "unique_files": 22,
       "instances": 55
     },
     {
       "lod": 1,
-      "triangles": 129442,
+      "triangles": 128752,
       "draw_calls": 350,
-      "unique_model_bytes": 4981084,
+      "unique_model_bytes": 4940584,
       "unique_files": 22,
       "instances": 55
     },
     {
       "lod": 2,
-      "triangles": 75020,
+      "triangles": 74522,
       "draw_calls": 118,
-      "unique_model_bytes": 2345168,
+      "unique_model_bytes": 2310124,
       "unique_files": 21,
       "instances": 55
     }

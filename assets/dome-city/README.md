@@ -18,9 +18,9 @@ The assembly line is raised 0.28 m and the solar complex 0.25 m as instance plac
 
 | City selection | Triangles, repeated copies counted | Exported primitive draws | Unique GLB bytes | Unique files |
 | --- | ---: | ---: | ---: | ---: |
-| LOD0 / detailed buildings | 254,978 | 462 | 7,536,032 | 22 |
-| LOD1 / game candidates | 129,442 | 350 | 4,981,084 | 22 |
-| LOD2 / static distance | 75,020 | 118 | 2,345,168 | 21 |
+| LOD0 / detailed buildings | 253,904 | 462 | 7,484,776 | 22 |
+| LOD1 / game candidates | 128,752 | 350 | 4,940,584 | 22 |
+| LOD2 / static distance | 74,522 | 118 | 2,310,124 | 21 |
 
 Values exclude viewer terrain, road markings, labels and line guides. They include both tanks and all four sentries. Primitive counts are not measured renderer calls or FPS. Existing single-tier containers are retained in every view; assembly line and solar use their game tier in the detailed city view. Consequently the city distance scene is not a one-draw merged export and does not imply retroactive compliance of every older asset.
 

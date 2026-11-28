@@ -48,12 +48,12 @@ ISAO reuses `Rotor_Cycle`, `Emotion_Working` and `Tool_Fabricate` through an Ani
 
 | Selection | Source GLB bytes | Source mesh triangles | Source primitive draws | Generated wire segments |
 | --- | ---: | ---: | ---: | ---: |
-| Detailed / LOD0 | 12,562,744 | 240,924 | 221 | 155,768 |
-| Game / LOD1 | 2,734,600 | 45,431 | 171 | 26,839 |
+| Detailed / LOD0 | 12,555,084 | 240,826 | 221 | 155,608 |
+| Game / LOD1 | 2,728,284 | 45,365 | 171 | 26,679 |
 
 Source counts include the tank and dome meshes used to generate linework and all ISAO expression meshes, including hidden states. They are not simultaneous rendered-scene counts. Actual model-only renderer measurements at six story times are recorded separately in `viewer-validation.json`; scenery, labels and stage lighting are excluded from those passes. Shader clipping still submits full line buffers, even when only part of the build is visible. The detailed selection is intended for close shots/recording, and the reduced selection is the default. No FPS claim or new per-module budget-compliance claim is made for this multi-asset composition.
 
-At the final overview camera (144 s), the measured model-only pass is 32,809 triangles / 96 draws / 11,364 line segments for the game selection and 205,448 triangles / 146 draws / 27,306 line segments for the detailed selection. Counts change with the camera frustum and active build effects; these are actual submitted render primitives, not the full source totals above.
+At the final overview camera (144 s), the measured model-only pass is 32,809 triangles / 96 draws / 11,204 line segments for the game selection and 205,448 triangles / 146 draws / 27,146 line segments for the detailed selection. Counts change with the camera frustum and active build effects; these are actual submitted render primitives, not the full source totals above.
 
 There is no automatic LOD swap. Static donor distance proxies retain their canonical parked poses and cannot reproduce the final raised print arm, so they are deliberately not presented as an animated scene tier. The source families' separate loading/distance exports remain available to the game. Damage states and LOD are separate; this diorama demonstrates D0 only. Release gltfpack packing/decoded validation, game-camera review and reference-device measurements remain pending if the scene is integrated into gameplay.
 

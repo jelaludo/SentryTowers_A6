@@ -1,5 +1,26 @@
 # Devlog
 
+## 28 November 2026 / Dome colony — z-fighting fixes at ports, foundation and sentry deck
+
+Fixed flickering surfaces in every dome. All six roles share this geometry; the clear habitat, biosphere and research shells expose the port floors.
+
+- **Port tunnels:** each mezzanine walkway ran from 2 to 12 m out from the centre. For 5 m of that run, its steel top shared the 7.9 m plane with the dark port floor: 12 m² of exactly coplanar faces per port, 48 m² per dome at LOD0 and LOD1. The side walls also rose 1 cm into the port roof on every tier. Walkways now stop at the port floor's inner edge, 7 m out, and side walls run from the floor top to the roof underside (7.9–11.69 m). The tunnel floor now reads dark past the mouth instead of showing a flickering steel strip.
+- **Foundation:** the role accent band on habitat, research, power and logistics lay 3 cm above a full dark plinth top. The plinth top is now a ring outside the band, so the band fills the opening and no upward faces stack. The look is unchanged.
+- **Sentry deck:** the steel disc lay 2.5 cm above the pad, and the amber markings 1.6 cm above the disc. The deck top is now one flush layer at 32 m: dark rim, steel disc and eight radial amber strips, tiled without overlap. The strips now sit inside the disc, centred 1.8 m out and 1 cm off their bearing lines, so opposite strips share no edge line. Collinear edges had triangulated into a zero-area sliver.
+- **Defense:** firing results are identical. `measure-dome-defense.mjs` now reads the deck top from the model instead of a fixed 32.041 m. With the deck flush at 32.0 m, the measured gun and tray clearance rises from 0.950 to 0.991 m.
+- **Measured:** habitat LOD1 was rendered with a slow camera orbit (24 frames, 0.2 m near plane, as in the Dome City viewer). Pixels that flipped in at least a third of the frames fell from 60,556 to 0 close to a port, and from 831 to 26 through the shell at about 80 m. A telephoto still of the deck from 300 m shows streaks on the old steel disc and none on the new deck. The accent band showed no artifact in stills before or after; its fix is geometric.
+- **Validation:** `validate-dome-colony.mjs` now fails when same-facing faces overlap within 3 cm at the port tunnels, the foundation top or the deck top. On the previous habitat LOD0, LOD1 and LOD2 it finds 132/132/120 port, 64/32/16 foundation and 88/56/40 deck overlaps; on the 18 rebuilt dome files it finds none. Deck and rim top areas equal their exact polygon areas on every tier, so the inlays leave no holes.
+- **Counts:** triangles fall by 50–162 per dome file and plain bytes by 5–11 KB; draw calls are unchanged and every budget passes. The README table is updated.
+- **Refreshed:** the defense report, plus the source records in Dome City, the elevator-city diorama, the space elevator and the STALHEART diorama; all their validators pass. The derived Blender review scenes and previews were regenerated.
+
+Pending: the same scan still finds small exact or near overlaps elsewhere, unchanged:
+
+- the sentry cradle's dark tray plate and steel rails share 4 cm strips of side and end faces, on every dome and tier;
+- fork plate and arm faces that share a colour or face down under the deck (not visible);
+- logistics crate dividers stand 2–3 cm proud of the crates (LOD0 and LOD1);
+- research console knobs sit 2.5 cm below the panel top (LOD0);
+- habitat window-mullion tops (LOD0, a few square centimetres).
+
 ## 26 November 2026 / TAKAASHI-02 — braided-actuator spider crab variant
 
 Added TAKAASHI-02, a variant of TAKAASHI-01 built from the user's actuator notes. It keeps the same 84-joint skeleton, rest pose, sockets and nine clips, so one controller drives either crab.

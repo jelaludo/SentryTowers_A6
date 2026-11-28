@@ -213,8 +213,8 @@
     {
       "lod": 0,
       "role": "Detailed recording composition",
-      "source_bytes": 12562744,
-      "source_triangles": 240924,
+      "source_bytes": 12555084,
+      "source_triangles": 240826,
       "source_draw_calls": 221,
       "sources": [
         {
@@ -396,9 +396,9 @@
           "file": "assets/dome-colony/habitat_d0_lod0.glb",
           "lod": 0,
           "damage_level": 0,
-          "bytes": 557108,
-          "sha256": "b687f2f394b7215af9a10a0424e8548f8cfcf049e1bc7c8e4eab29b8dbf8c932",
-          "triangles": 11496,
+          "bytes": 549448,
+          "sha256": "2c3387a2104810670af365318685b08ee18900b6ba5bb7a5b9d731825e81468c",
+          "triangles": 11398,
           "draw_calls": 8,
           "bounds": {
             "min": [
@@ -538,11 +538,11 @@
         },
         {
           "node": "HABITAT_BUILD_WIREFRAME",
-          "segments": 7520,
+          "segments": 7360,
           "bounds": {
             "min": [
               -7.300000190734863,
-              -1.1920929132713809e-8,
+              -4.469960681063618e-16,
               47.29999923706055
             ],
             "max": [
@@ -555,7 +555,7 @@
           "derived": true
         }
       ],
-      "generated_line_segments": 155768,
+      "generated_line_segments": 155608,
       "endpoint": {
         "tank_wireframe": true,
         "dome_wireframe": true,
@@ -570,8 +570,8 @@
     {
       "lod": 1,
       "role": "Reduced animated composition",
-      "source_bytes": 2734600,
-      "source_triangles": 45431,
+      "source_bytes": 2728284,
+      "source_triangles": 45365,
       "source_draw_calls": 171,
       "sources": [
         {
@@ -753,9 +753,9 @@
           "file": "assets/dome-colony/habitat_d0_lod1.glb",
           "lod": 1,
           "damage_level": 0,
-          "bytes": 298756,
-          "sha256": "7b8e231fea26d39e6df62eb1dd5c7dbf89908253330af34497caaa9fbaeb18fc",
-          "triangles": 5880,
+          "bytes": 292440,
+          "sha256": "9dcfc57cfd6eae5c6b8e1243ee40f31a95ea82fd847bb3bdc7fb7e29d6ae4783",
+          "triangles": 5814,
           "draw_calls": 8,
           "bounds": {
             "min": [
@@ -895,7 +895,7 @@
         },
         {
           "node": "HABITAT_BUILD_WIREFRAME",
-          "segments": 4320,
+          "segments": 4160,
           "bounds": {
             "min": [
               -7.300000190734863,
@@ -912,7 +912,7 @@
           "derived": true
         }
       ],
-      "generated_line_segments": 26839,
+      "generated_line_segments": 26679,
       "endpoint": {
         "tank_wireframe": true,
         "dome_wireframe": true,

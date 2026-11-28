@@ -390,7 +390,7 @@
       "z": 52,
       "draws": 66,
       "triangles": 18503,
-      "lines": 11542
+      "lines": 11382
     },
     {
       "time": 126,
@@ -420,7 +420,7 @@
       "z": 52,
       "draws": 65,
       "triangles": 18067,
-      "lines": 11542
+      "lines": 11382
     },
     {
       "time": 144,
@@ -450,7 +450,7 @@
       "z": 52,
       "draws": 104,
       "triangles": 32827,
-      "lines": 11446
+      "lines": 11286
     },
     {
       "kind": "model-only",
@@ -490,7 +490,7 @@
       "time": 116,
       "calls": 58,
       "triangles": 18485,
-      "lines": 11460
+      "lines": 11300
     },
     {
       "kind": "model-only",
@@ -498,7 +498,7 @@
       "time": 144,
       "calls": 96,
       "triangles": 32809,
-      "lines": 11364
+      "lines": 11204
     },
     {
       "time": 2,
@@ -888,7 +888,7 @@
       "z": 52,
       "draws": 81,
       "triangles": 166878,
-      "lines": 27484
+      "lines": 27324
     },
     {
       "time": 126,
@@ -918,7 +918,7 @@
       "z": 52,
       "draws": 80,
       "triangles": 166554,
-      "lines": 27484
+      "lines": 27324
     },
     {
       "time": 144,
@@ -948,7 +948,7 @@
       "z": 52,
       "draws": 154,
       "triangles": 205466,
-      "lines": 27388
+      "lines": 27228
     },
     {
       "kind": "model-only",
@@ -988,7 +988,7 @@
       "time": 116,
       "calls": 73,
       "triangles": 166860,
-      "lines": 27402
+      "lines": 27242
     },
     {
       "kind": "model-only",
@@ -996,11 +996,11 @@
       "time": 144,
       "calls": 146,
       "triangles": 205448,
-      "lines": 27306
+      "lines": 27146
     }
   ],
   "arrival_camera": {
-    "frontDot": 0.7650869641129069,
+    "frontDot": 0.7650869641129072,
     "working": 1
   },
   "checks": [

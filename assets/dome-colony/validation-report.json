@@ -2,165 +2,255 @@
   "assets": [
     {
       "file": "biosphere_d0_lod0.glb",
-      "triangles": 12184,
+      "triangles": 12022,
       "draw_calls": 8,
-      "bytes": 665996,
+      "bytes": 655688,
       "errors": 0,
       "warnings": 0,
-      "degenerate": 0
+      "degenerate": 0,
+      "coplanar_overlaps": {
+        "ports": 0,
+        "foundation": 0,
+        "deck": 0
+      }
     },
     {
       "file": "biosphere_d0_lod1.glb",
-      "triangles": 6344,
+      "triangles": 6246,
       "draw_calls": 8,
-      "bytes": 362524,
+      "bytes": 354904,
       "errors": 0,
       "warnings": 0,
-      "degenerate": 0
+      "degenerate": 0,
+      "coplanar_overlaps": {
+        "ports": 0,
+        "foundation": 0,
+        "deck": 0
+      }
     },
     {
       "file": "biosphere_d0_lod2.glb",
-      "triangles": 2192,
+      "triangles": 2126,
       "draw_calls": 1,
-      "bytes": 110316,
+      "bytes": 104052,
       "errors": 0,
       "warnings": 0,
-      "degenerate": 0
+      "degenerate": 0,
+      "coplanar_overlaps": {
+        "ports": 0,
+        "foundation": 0,
+        "deck": 0
+      }
     },
     {
       "file": "fabrication_d0_lod0.glb",
-      "triangles": 10904,
+      "triangles": 10742,
       "draw_calls": 8,
-      "bytes": 519864,
+      "bytes": 509548,
       "errors": 0,
       "warnings": 0,
-      "degenerate": 0
+      "degenerate": 0,
+      "coplanar_overlaps": {
+        "ports": 0,
+        "foundation": 0,
+        "deck": 0
+      }
     },
     {
       "file": "fabrication_d0_lod1.glb",
-      "triangles": 5704,
+      "triangles": 5606,
       "draw_calls": 8,
-      "bytes": 289352,
+      "bytes": 281728,
       "errors": 0,
       "warnings": 0,
-      "degenerate": 0
+      "degenerate": 0,
+      "coplanar_overlaps": {
+        "ports": 0,
+        "foundation": 0,
+        "deck": 0
+      }
     },
     {
       "file": "fabrication_d0_lod2.glb",
-      "triangles": 2192,
+      "triangles": 2126,
       "draw_calls": 1,
-      "bytes": 110316,
+      "bytes": 104052,
       "errors": 0,
       "warnings": 0,
-      "degenerate": 0
+      "degenerate": 0,
+      "coplanar_overlaps": {
+        "ports": 0,
+        "foundation": 0,
+        "deck": 0
+      }
     },
     {
       "file": "habitat_d0_lod0.glb",
-      "triangles": 11496,
+      "triangles": 11398,
       "draw_calls": 8,
-      "bytes": 557108,
+      "bytes": 549448,
       "errors": 0,
       "warnings": 0,
-      "degenerate": 0
+      "degenerate": 0,
+      "coplanar_overlaps": {
+        "ports": 0,
+        "foundation": 0,
+        "deck": 0
+      }
     },
     {
       "file": "habitat_d0_lod1.glb",
-      "triangles": 5880,
+      "triangles": 5814,
       "draw_calls": 8,
-      "bytes": 298756,
+      "bytes": 292440,
       "errors": 0,
       "warnings": 0,
-      "degenerate": 0
+      "degenerate": 0,
+      "coplanar_overlaps": {
+        "ports": 0,
+        "foundation": 0,
+        "deck": 0
+      }
     },
     {
       "file": "habitat_d0_lod2.glb",
-      "triangles": 2304,
+      "triangles": 2254,
       "draw_calls": 1,
-      "bytes": 116820,
+      "bytes": 111188,
       "errors": 0,
       "warnings": 0,
-      "degenerate": 0
+      "degenerate": 0,
+      "coplanar_overlaps": {
+        "ports": 0,
+        "foundation": 0,
+        "deck": 0
+      }
     },
     {
       "file": "research_d0_lod0.glb",
-      "triangles": 11816,
+      "triangles": 11718,
       "draw_calls": 8,
-      "bytes": 551252,
+      "bytes": 543592,
       "errors": 0,
       "warnings": 0,
-      "degenerate": 0
+      "degenerate": 0,
+      "coplanar_overlaps": {
+        "ports": 0,
+        "foundation": 0,
+        "deck": 0
+      }
     },
     {
       "file": "research_d0_lod1.glb",
-      "triangles": 6232,
+      "triangles": 6166,
       "draw_calls": 8,
-      "bytes": 304036,
+      "bytes": 297720,
       "errors": 0,
       "warnings": 0,
-      "degenerate": 0
+      "degenerate": 0,
+      "coplanar_overlaps": {
+        "ports": 0,
+        "foundation": 0,
+        "deck": 0
+      }
     },
     {
       "file": "research_d0_lod2.glb",
-      "triangles": 2304,
+      "triangles": 2254,
       "draw_calls": 1,
-      "bytes": 116820,
+      "bytes": 111192,
       "errors": 0,
       "warnings": 0,
-      "degenerate": 0
+      "degenerate": 0,
+      "coplanar_overlaps": {
+        "ports": 0,
+        "foundation": 0,
+        "deck": 0
+      }
     },
     {
       "file": "power_d0_lod0.glb",
-      "triangles": 11768,
+      "triangles": 11670,
       "draw_calls": 8,
-      "bytes": 560248,
+      "bytes": 552592,
       "errors": 0,
       "warnings": 0,
-      "degenerate": 0
+      "degenerate": 0,
+      "coplanar_overlaps": {
+        "ports": 0,
+        "foundation": 0,
+        "deck": 0
+      }
     },
     {
       "file": "power_d0_lod1.glb",
-      "triangles": 6248,
+      "triangles": 6182,
       "draw_calls": 8,
-      "bytes": 309384,
+      "bytes": 303072,
       "errors": 0,
       "warnings": 0,
-      "degenerate": 0
+      "degenerate": 0,
+      "coplanar_overlaps": {
+        "ports": 0,
+        "foundation": 0,
+        "deck": 0
+      }
     },
     {
       "file": "power_d0_lod2.glb",
-      "triangles": 2304,
+      "triangles": 2254,
       "draw_calls": 1,
-      "bytes": 116816,
+      "bytes": 111188,
       "errors": 0,
       "warnings": 0,
-      "degenerate": 0
+      "degenerate": 0,
+      "coplanar_overlaps": {
+        "ports": 0,
+        "foundation": 0,
+        "deck": 0
+      }
     },
     {
       "file": "logistics_d0_lod0.glb",
-      "triangles": 11496,
+      "triangles": 11398,
       "draw_calls": 8,
-      "bytes": 556892,
+      "bytes": 549236,
       "errors": 0,
       "warnings": 0,
-      "degenerate": 0
+      "degenerate": 0,
+      "coplanar_overlaps": {
+        "ports": 0,
+        "foundation": 0,
+        "deck": 0
+      }
     },
     {
       "file": "logistics_d0_lod1.glb",
-      "triangles": 6168,
+      "triangles": 6102,
       "draw_calls": 8,
-      "bytes": 321004,
+      "bytes": 314692,
       "errors": 0,
       "warnings": 0,
-      "degenerate": 0
+      "degenerate": 0,
+      "coplanar_overlaps": {
+        "ports": 0,
+        "foundation": 0,
+        "deck": 0
+      }
     },
     {
       "file": "logistics_d0_lod2.glb",
-      "triangles": 2304,
+      "triangles": 2254,
       "draw_calls": 1,
-      "bytes": 116820,
+      "bytes": 111192,
       "errors": 0,
       "warnings": 0,
-      "degenerate": 0
+      "degenerate": 0,
+      "coplanar_overlaps": {
+        "ports": 0,
+        "foundation": 0,
+        "deck": 0
+      }
     },
     {
       "file": "bridge_d0_lod0.glb",
@@ -265,8 +355,8 @@
     },
     "mechanical": {
       "min_moving_geometry_y_m": 32.99135089253574,
-      "deck_highest_marking_m": 32.041,
-      "minimum_vertical_clearance_m": 0.9503508925357451,
+      "deck_highest_marking_m": 32,
+      "minimum_vertical_clearance_m": 0.9913508925357419,
       "scope": "Bearing collars intentionally contact the cradle at its pivot. Exact transformed vertex heights at sampled depressions; gun and cradle versus deck. Fork inner faces x=±1.24 m, cradle max |x|=1.20 m and gun max |x|=0.80 m, leaving 0.04 m cradle-side clearance at rest and yaw."
     }
   }

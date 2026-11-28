@@ -1,112 +1,112 @@
 {
   "module_files": {
     "../dome-colony/biosphere_d0_lod0.glb": {
-      "bytes": 665996,
-      "triangles": 12184,
+      "bytes": 655688,
+      "triangles": 12022,
       "draw_calls": 8,
-      "sha256": "8219e2a1292119f301235f55218ca13e74a8a707f21f30267ad45d3a4fb3dc45"
+      "sha256": "5c94546af039a29034ae2ca801fd340fb829bbab19b80232bf3912fd190e33f0"
     },
     "../dome-colony/biosphere_d0_lod1.glb": {
-      "bytes": 362524,
-      "triangles": 6344,
+      "bytes": 354904,
+      "triangles": 6246,
       "draw_calls": 8,
-      "sha256": "476635f5033d6da590e1676c22a39f897a0e5956e17950b298c43f41613513a9"
+      "sha256": "ca68f524f09ab347ead18738366ee3f27caf8743ceeafceb08fd74b4e54dfe7f"
     },
     "../dome-colony/biosphere_d0_lod2.glb": {
-      "bytes": 110316,
-      "triangles": 2192,
+      "bytes": 104052,
+      "triangles": 2126,
       "draw_calls": 1,
-      "sha256": "bbcd122c25617303de08619339bf87b22953722f8b5b5f1415a44c562761601f"
+      "sha256": "d9f3ab62116cbc59498780ecf9816fd3ded81f1fb7bc5ae7c17319ae44211a1b"
     },
     "../dome-colony/fabrication_d0_lod0.glb": {
-      "bytes": 519864,
-      "triangles": 10904,
+      "bytes": 509548,
+      "triangles": 10742,
       "draw_calls": 8,
-      "sha256": "f0d160c07b46cba1d56022585db4c92fd61762a3c4353771b53ee9dcf2cf74d3"
+      "sha256": "e328b21e6603200359c8e19d9d9a5d65378e947269e74147b631178aa998b87a"
     },
     "../dome-colony/fabrication_d0_lod1.glb": {
-      "bytes": 289352,
-      "triangles": 5704,
+      "bytes": 281728,
+      "triangles": 5606,
       "draw_calls": 8,
-      "sha256": "c9b6684660ec330e9f5b01c0f32b18d984edde57495793216673637e67d1cc79"
+      "sha256": "62c4956e505106a1a301ccfe97ba146d6c892f2ab41bf7668b21761aec775a77"
     },
     "../dome-colony/fabrication_d0_lod2.glb": {
-      "bytes": 110316,
-      "triangles": 2192,
+      "bytes": 104052,
+      "triangles": 2126,
       "draw_calls": 1,
-      "sha256": "ec933e0ca30f0bdc6a883267dc0e63fd49a77c56ffa2e5ae05dcdb49857da650"
+      "sha256": "192895de06bc2957359f7742c8d50104a679a2de70718a6ba98e18db0614a2f6"
     },
     "../dome-colony/habitat_d0_lod0.glb": {
-      "bytes": 557108,
-      "triangles": 11496,
+      "bytes": 549448,
+      "triangles": 11398,
       "draw_calls": 8,
-      "sha256": "b687f2f394b7215af9a10a0424e8548f8cfcf049e1bc7c8e4eab29b8dbf8c932"
+      "sha256": "2c3387a2104810670af365318685b08ee18900b6ba5bb7a5b9d731825e81468c"
     },
     "../dome-colony/habitat_d0_lod1.glb": {
-      "bytes": 298756,
-      "triangles": 5880,
+      "bytes": 292440,
+      "triangles": 5814,
       "draw_calls": 8,
-      "sha256": "7b8e231fea26d39e6df62eb1dd5c7dbf89908253330af34497caaa9fbaeb18fc"
+      "sha256": "9dcfc57cfd6eae5c6b8e1243ee40f31a95ea82fd847bb3bdc7fb7e29d6ae4783"
     },
     "../dome-colony/habitat_d0_lod2.glb": {
-      "bytes": 116820,
-      "triangles": 2304,
+      "bytes": 111188,
+      "triangles": 2254,
       "draw_calls": 1,
-      "sha256": "9d2bd16e978dbcb95236b2ebe90fbe17ef634af347a5b217259901c4fe6a4372"
+      "sha256": "e7136626e51ae0af71c21a2308d657606fcd24d09daa1985aa3bf670e30d983e"
     },
     "../dome-colony/research_d0_lod0.glb": {
-      "bytes": 551252,
-      "triangles": 11816,
+      "bytes": 543592,
+      "triangles": 11718,
       "draw_calls": 8,
-      "sha256": "72ba9c991c7be46b3b340fcdb7fa0c7c9f031e92870387e5414d5ecfcbb3c764"
+      "sha256": "b6bacb254a5f06bbcf931eeecccaea57a7bfd0db4a5d0c367f42172d2760482d"
     },
     "../dome-colony/research_d0_lod1.glb": {
-      "bytes": 304036,
-      "triangles": 6232,
+      "bytes": 297720,
+      "triangles": 6166,
       "draw_calls": 8,
-      "sha256": "8084a012971e5c5c6b39a35a34e84a344d889f26170aa35c2c2b63b06d89f8ee"
+      "sha256": "6145987da2e8fb6912bd8004c37616f1378b765e9be5c91fd3fa959ad9655b2c"
     },
     "../dome-colony/research_d0_lod2.glb": {
-      "bytes": 116820,
-      "triangles": 2304,
+      "bytes": 111192,
+      "triangles": 2254,
       "draw_calls": 1,
-      "sha256": "e0e50d2bd7610e9521efa533474080f04911c3cac94591963085b0d4bf711293"
+      "sha256": "8aaf2b94eaea150d542b334020a529d82f0c655aca698418b69790ea5486dbe6"
     },
     "../dome-colony/power_d0_lod0.glb": {
-      "bytes": 560248,
-      "triangles": 11768,
+      "bytes": 552592,
+      "triangles": 11670,
       "draw_calls": 8,
-      "sha256": "e322bd2099aa7d5d57654039cea9505c7b84dbf6481aaf6f6323e7e7d45ba06e"
+      "sha256": "42adf7e432b91db43638107b1349da9769640e6c049fe8e74b306c97476f148c"
     },
     "../dome-colony/power_d0_lod1.glb": {
-      "bytes": 309384,
-      "triangles": 6248,
+      "bytes": 303072,
+      "triangles": 6182,
       "draw_calls": 8,
-      "sha256": "0b014c0fab356bdf2e49ad71a35557ff13805b93b8ecb4b805e8a2d790a6351b"
+      "sha256": "1adfb10f3eddbf7544ffb9cbc6064db78d466cc08b09e337bc0ef6e1b7733807"
     },
     "../dome-colony/power_d0_lod2.glb": {
-      "bytes": 116816,
-      "triangles": 2304,
+      "bytes": 111188,
+      "triangles": 2254,
       "draw_calls": 1,
-      "sha256": "7055ac81f30f10cd448629d4fe00787dbec326ccff0dea9c8f3ee4d465b0f520"
+      "sha256": "6864aa90af1356529c744857dffa299294bd95f5bd6801fb253208e1d8182a8b"
     },
     "../dome-colony/logistics_d0_lod0.glb": {
-      "bytes": 556892,
-      "triangles": 11496,
+      "bytes": 549236,
+      "triangles": 11398,
       "draw_calls": 8,
-      "sha256": "76a6e43fab7d96ceea4bf051c4774fb4c09694abc52bb9a00c24d5fc6d34d020"
+      "sha256": "1de7c3dcdbd4a87a21eadfa81d1222d67d8317438618e614fa0af5c3ae3f925c"
     },
     "../dome-colony/logistics_d0_lod1.glb": {
-      "bytes": 321004,
-      "triangles": 6168,
+      "bytes": 314692,
+      "triangles": 6102,
       "draw_calls": 8,
-      "sha256": "172ae45d92ff111c5b7b4ac093cadeb60dcf47693c75515b1f39754d8b7e3b39"
+      "sha256": "ea27236c221689ffa2b9d21339cf3a934e96acca9344555cec39d58337b08e1a"
     },
     "../dome-colony/logistics_d0_lod2.glb": {
-      "bytes": 116820,
-      "triangles": 2304,
+      "bytes": 111192,
+      "triangles": 2254,
       "draw_calls": 1,
-      "sha256": "993a712d48d74cd5c189b428a5a424acbde08c906de0d03d0c444160330aa07b"
+      "sha256": "6a132c6e15dd717dee5e9e5a15aa189b7f195407d0f40ca0910671396f30213c"
     },
     "../dome-colony/bridge_d0_lod0.glb": {
       "bytes": 68632,

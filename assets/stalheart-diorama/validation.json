@@ -5,8 +5,8 @@
   "tiers": [
     {
       "lod": 0,
-      "source_bytes": 12562744,
-      "line_segments": 155768,
+      "source_bytes": 12555084,
+      "line_segments": 155608,
       "dome_width_m": 14.600000381469727,
       "dome_height_m": 17.924999237060547,
       "dome_side_clearance_m": 6.799999809265136,
@@ -15,8 +15,8 @@
     },
     {
       "lod": 1,
-      "source_bytes": 2734600,
-      "line_segments": 26839,
+      "source_bytes": 2728284,
+      "line_segments": 26679,
       "dome_width_m": 14.600000381469727,
       "dome_height_m": 17.924999237060547,
       "dome_side_clearance_m": 6.799999809265136,

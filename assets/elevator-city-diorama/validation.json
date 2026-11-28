@@ -12,14 +12,14 @@
   "tiers": [
     {
       "lod": 0,
-      "source_bytes": 8805316,
-      "composed_visible_triangles": 267224,
+      "source_bytes": 8754060,
+      "composed_visible_triangles": 266312,
       "composed_primitive_draws": 283
     },
     {
       "lod": 1,
-      "source_bytes": 3802996,
-      "composed_visible_triangles": 101692,
+      "source_bytes": 3762496,
+      "composed_visible_triangles": 101100,
       "composed_primitive_draws": 249
     }
   ],

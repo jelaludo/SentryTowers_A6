@@ -10,8 +10,8 @@
   "sources": [
     {
       "path": "assets/dome-colony/habitat_d0_lod2.glb",
-      "bytes": 116820,
-      "sha256": "9d2bd16e978dbcb95236b2ebe90fbe17ef634af347a5b217259901c4fe6a4372",
+      "bytes": 111188,
+      "sha256": "e7136626e51ae0af71c21a2308d657606fcd24d09daa1985aa3bf670e30d983e",
       "role": "Unmodified viewer-only scale reference; excluded from new GLBs"
     },
     {
