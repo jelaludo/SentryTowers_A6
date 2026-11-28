@@ -9,7 +9,7 @@
       "height": 55,
       "multiplier": 1,
       "draws": 226,
-      "triangles": 104068
+      "triangles": 104452
     },
     {
       "time": 19,
@@ -18,7 +18,7 @@
       "height": 55,
       "multiplier": 1,
       "draws": 112,
-      "triangles": 68930
+      "triangles": 69314
     },
     {
       "time": 28,
@@ -147,7 +147,7 @@
     {
       "kind": "model-only",
       "lod": 1,
-      "triangles": 101356,
+      "triangles": 101740,
       "draws": 257
     },
     {
@@ -157,7 +157,7 @@
       "height": 55,
       "multiplier": 1,
       "draws": 226,
-      "triangles": 195020
+      "triangles": 195404
     },
     {
       "time": 19,
@@ -166,7 +166,7 @@
       "height": 55,
       "multiplier": 1,
       "draws": 112,
-      "triangles": 116724
+      "triangles": 117108
     },
     {
       "time": 28,
@@ -295,7 +295,7 @@
     {
       "kind": "model-only",
       "lod": 0,
-      "triangles": 266824,
+      "triangles": 267208,
       "draws": 291
     }
   ],

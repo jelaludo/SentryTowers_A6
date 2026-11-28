@@ -8,11 +8,7 @@
       "errors": 0,
       "warnings": 0,
       "degenerate": 0,
-      "coplanar_overlaps": {
-        "ports": 0,
-        "foundation": 0,
-        "deck": 0
-      }
+      "coplanar_overlaps": 0
     },
     {
       "file": "biosphere_d0_lod1.glb",
@@ -22,11 +18,7 @@
       "errors": 0,
       "warnings": 0,
       "degenerate": 0,
-      "coplanar_overlaps": {
-        "ports": 0,
-        "foundation": 0,
-        "deck": 0
-      }
+      "coplanar_overlaps": 0
     },
     {
       "file": "biosphere_d0_lod2.glb",
@@ -36,11 +28,7 @@
       "errors": 0,
       "warnings": 0,
       "degenerate": 0,
-      "coplanar_overlaps": {
-        "ports": 0,
-        "foundation": 0,
-        "deck": 0
-      }
+      "coplanar_overlaps": 0
     },
     {
       "file": "fabrication_d0_lod0.glb",
@@ -50,11 +38,7 @@
       "errors": 0,
       "warnings": 0,
       "degenerate": 0,
-      "coplanar_overlaps": {
-        "ports": 0,
-        "foundation": 0,
-        "deck": 0
-      }
+      "coplanar_overlaps": 0
     },
     {
       "file": "fabrication_d0_lod1.glb",
@@ -64,11 +48,7 @@
       "errors": 0,
       "warnings": 0,
       "degenerate": 0,
-      "coplanar_overlaps": {
-        "ports": 0,
-        "foundation": 0,
-        "deck": 0
-      }
+      "coplanar_overlaps": 0
     },
     {
       "file": "fabrication_d0_lod2.glb",
@@ -78,11 +58,7 @@
       "errors": 0,
       "warnings": 0,
       "degenerate": 0,
-      "coplanar_overlaps": {
-        "ports": 0,
-        "foundation": 0,
-        "deck": 0
-      }
+      "coplanar_overlaps": 0
     },
     {
       "file": "habitat_d0_lod0.glb",
@@ -92,11 +68,7 @@
       "errors": 0,
       "warnings": 0,
       "degenerate": 0,
-      "coplanar_overlaps": {
-        "ports": 0,
-        "foundation": 0,
-        "deck": 0
-      }
+      "coplanar_overlaps": 0
     },
     {
       "file": "habitat_d0_lod1.glb",
@@ -106,11 +78,7 @@
       "errors": 0,
       "warnings": 0,
       "degenerate": 0,
-      "coplanar_overlaps": {
-        "ports": 0,
-        "foundation": 0,
-        "deck": 0
-      }
+      "coplanar_overlaps": 0
     },
     {
       "file": "habitat_d0_lod2.glb",
@@ -120,11 +88,7 @@
       "errors": 0,
       "warnings": 0,
       "degenerate": 0,
-      "coplanar_overlaps": {
-        "ports": 0,
-        "foundation": 0,
-        "deck": 0
-      }
+      "coplanar_overlaps": 0
     },
     {
       "file": "research_d0_lod0.glb",
@@ -134,11 +98,7 @@
       "errors": 0,
       "warnings": 0,
       "degenerate": 0,
-      "coplanar_overlaps": {
-        "ports": 0,
-        "foundation": 0,
-        "deck": 0
-      }
+      "coplanar_overlaps": 0
     },
     {
       "file": "research_d0_lod1.glb",
@@ -148,11 +108,7 @@
       "errors": 0,
       "warnings": 0,
       "degenerate": 0,
-      "coplanar_overlaps": {
-        "ports": 0,
-        "foundation": 0,
-        "deck": 0
-      }
+      "coplanar_overlaps": 0
     },
     {
       "file": "research_d0_lod2.glb",
@@ -162,11 +118,7 @@
       "errors": 0,
       "warnings": 0,
       "degenerate": 0,
-      "coplanar_overlaps": {
-        "ports": 0,
-        "foundation": 0,
-        "deck": 0
-      }
+      "coplanar_overlaps": 0
     },
     {
       "file": "power_d0_lod0.glb",
@@ -176,11 +128,7 @@
       "errors": 0,
       "warnings": 0,
       "degenerate": 0,
-      "coplanar_overlaps": {
-        "ports": 0,
-        "foundation": 0,
-        "deck": 0
-      }
+      "coplanar_overlaps": 0
     },
     {
       "file": "power_d0_lod1.glb",
@@ -190,11 +138,7 @@
       "errors": 0,
       "warnings": 0,
       "degenerate": 0,
-      "coplanar_overlaps": {
-        "ports": 0,
-        "foundation": 0,
-        "deck": 0
-      }
+      "coplanar_overlaps": 0
     },
     {
       "file": "power_d0_lod2.glb",
@@ -204,39 +148,27 @@
       "errors": 0,
       "warnings": 0,
       "degenerate": 0,
-      "coplanar_overlaps": {
-        "ports": 0,
-        "foundation": 0,
-        "deck": 0
-      }
+      "coplanar_overlaps": 0
     },
     {
       "file": "logistics_d0_lod0.glb",
-      "triangles": 11398,
+      "triangles": 11782,
       "draw_calls": 8,
-      "bytes": 549236,
+      "bytes": 579188,
       "errors": 0,
       "warnings": 0,
       "degenerate": 0,
-      "coplanar_overlaps": {
-        "ports": 0,
-        "foundation": 0,
-        "deck": 0
-      }
+      "coplanar_overlaps": 0
     },
     {
       "file": "logistics_d0_lod1.glb",
-      "triangles": 6102,
+      "triangles": 6486,
       "draw_calls": 8,
-      "bytes": 314692,
+      "bytes": 344644,
       "errors": 0,
       "warnings": 0,
       "degenerate": 0,
-      "coplanar_overlaps": {
-        "ports": 0,
-        "foundation": 0,
-        "deck": 0
-      }
+      "coplanar_overlaps": 0
     },
     {
       "file": "logistics_d0_lod2.glb",
@@ -246,11 +178,7 @@
       "errors": 0,
       "warnings": 0,
       "degenerate": 0,
-      "coplanar_overlaps": {
-        "ports": 0,
-        "foundation": 0,
-        "deck": 0
-      }
+      "coplanar_overlaps": 0
     },
     {
       "file": "bridge_d0_lod0.glb",
@@ -259,7 +187,8 @@
       "bytes": 68632,
       "errors": 0,
       "warnings": 0,
-      "degenerate": 0
+      "degenerate": 0,
+      "coplanar_overlaps": 0
     },
     {
       "file": "bridge_d0_lod1.glb",
@@ -268,7 +197,8 @@
       "bytes": 39240,
       "errors": 0,
       "warnings": 0,
-      "degenerate": 0
+      "degenerate": 0,
+      "coplanar_overlaps": 0
     },
     {
       "file": "bridge_d0_lod2.glb",
@@ -277,7 +207,8 @@
       "bytes": 36800,
       "errors": 0,
       "warnings": 0,
-      "degenerate": 0
+      "degenerate": 0,
+      "coplanar_overlaps": 0
     },
     {
       "file": "bridge_long_d0_lod0.glb",
@@ -286,7 +217,8 @@
       "bytes": 94032,
       "errors": 0,
       "warnings": 0,
-      "degenerate": 0
+      "degenerate": 0,
+      "coplanar_overlaps": 0
     },
     {
       "file": "bridge_long_d0_lod1.glb",
@@ -295,7 +227,8 @@
       "bytes": 53892,
       "errors": 0,
       "warnings": 0,
-      "degenerate": 0
+      "degenerate": 0,
+      "coplanar_overlaps": 0
     },
     {
       "file": "bridge_long_d0_lod2.glb",
@@ -304,7 +237,8 @@
       "bytes": 51448,
       "errors": 0,
       "warnings": 0,
-      "degenerate": 0
+      "degenerate": 0,
+      "coplanar_overlaps": 0
     }
   ],
   "errors": [],

@@ -16,7 +16,8 @@ export function buildColonyModule(kind,lod){
  function ring(r,y,c){add(new T.TorusGeometry(r,fine?.095:.1,far?3:4,n),c,[0,y,0],[Math.PI/2,0,0]);}
  if(isBridge){
   box([half*2,.4,4.4],[0,7.7,0],C.white);
-  for(const x of (half===10?[-10,10]:[-26,-10,10,26])){box([1,7.5,1],[x,3.75,0],C.steel);box([2,.3,2],[x,.15,0],C.dark);}
+  // Columns stand on their feet (0.3–7.5 m) rather than sharing the feet's ground face.
+  for(const x of (half===10?[-10,10]:[-26,-10,10,26])){box([1,7.2,1],[x,3.9,0],C.steel);box([2,.3,2],[x,.15,0],C.dark);}
   for(const z of [-2,2])box([half*2,1.1,.18],[0,8.45,z],C.white);
   for(const x of (half===10?[-10,-5,0,5,10]:[-26,-18,-10,0,10,18,26])){for(let i=0;i<8;i++){const a=i*Math.PI/8,b=(i+1)*Math.PI/8;beam([x,8.8+2*Math.sin(a),2*Math.cos(a)],[x,8.8+2*Math.sin(b),2*Math.cos(b)],.1,C.steel);}}
   const pos=[];for(let i=0;i<n/2;i++){const a=i*Math.PI/(n/2),b=(i+1)*Math.PI/(n/2);const p=[[-half,8.8+2*Math.sin(a),2*Math.cos(a)],[half,8.8+2*Math.sin(a),2*Math.cos(a)],[-half,8.8+2*Math.sin(b),2*Math.cos(b)],[half,8.8+2*Math.sin(b),2*Math.cos(b)]];for(const j of [0,1,2,1,3,2])pos.push(...p[j]);}const g=new T.BufferGeometry();g.setAttribute('position',new T.Float32BufferAttribute(pos,3));g.computeVertexNormals();add(g,far?C.cyan:C.white,[0,0,0],[0,0,0],far?'BODY':'GLASS');
@@ -42,8 +43,9 @@ export function buildColonyModule(kind,lod){
   yaw.userData={role:far?'lookup_only':'engine_pivot',axis:'+Y',range_deg:[-180,180]};
   cradle.userData={role:far?'lookup_only':'engine_pivot',axis:'+X',depression_range_deg:[0,70]};
   for(const x of [-1.35,1.35]){box([.22,3.6,.38],[x,1.8,0],C.steel,'FORK');box([.36,.5,.6],[x,3.6,0],C.amber,'FORK');}
-  box([2.92,.18,.7],[0,.1,0],C.steel,'FORK');
-  box([2.4,.14,2.4],[0,-.1,0],C.dark,'CRADLE');
+  // Fork base spans between the arms and the tray plate between the rails, so no faces are shared.
+  box([2.48,.18,.7],[0,.1,0],C.steel,'FORK');
+  box([2.08,.14,2.4],[0,-.1,0],C.dark,'CRADLE');
   for(const x of [-1.12,1.12])box([.16,.24,2.4],[x,.05,0],C.steel,'CRADLE');
   socket('SOCKET_SENTRY_00',[0,0,0],[0,1,0],'sentry');
   cradle.add(root.getObjectByName('SOCKET_SENTRY_00'));
@@ -72,21 +74,23 @@ export function buildColonyModule(kind,lod){
   }
   if(roleAccent){cyl(14.35,.16,[0,1.15,0],roleAccent);for(let i=0;i<4;i++){const a=Math.PI/4+i*Math.PI/2;box([.65,.8,.65],[12.9*Math.cos(a),2,12.9*Math.sin(a)],roleAccent);}}
   if(!far){
-   box([1.5,4.8,.2],[0,3.8,2.48],C.dark);box([1.5,.14,.2],[0,6.4,2.6],C.cyan);
+   box([1.5,4.9,.2],[0,3.75,2.48],C.dark);box([1.5,.14,.2],[0,6.4,2.6],C.cyan);
    if(kind==='biosphere'||kind==='fabrication')for(const x of [-8,-5,5,8])for(const z of [-6,-3,3,6]){if(kind==='biosphere'){box([2,.55,2],[x,1.75,z],C.white);box([1.8,.12,1.8],[x,2.08,z],C.dark);for(let k=0;k<(fine?4:2);k++)add(new T.IcosahedronGeometry(.55,0),C.green,[x+(k%2-.5)*.7,2.55,z+(Math.floor(k/2)-.5)*.7]);}else{box([2,1.3,1.6],[x,2,z],C.steel);box([1.6,.12,1.3],[x,2.72,z],C.amber);}}
    if(kind==='habitat'){
-    for(const x of [-7,7])for(const z of [-5,5])for(const floor of [0,1]){const y=2.5+floor*2.55;box([4,2.2,3.4],[x,y,z],C.white);box([3.5,1.1,.06],[x,y+.05,z+1.73],C.amber);box([3.5,1.1,.06],[x,y+.05,z-1.73],C.cyan);box([4.3,.12,3.7],[x,y-1.1,z],C.steel);if(fine)for(const dx of [-1,0,1])box([.06,1.1,.09],[x+dx,y+.05,z+1.78],C.dark);}
+    for(const x of [-7,7])for(const z of [-5,5])for(const floor of [0,1]){const y=2.5+floor*2.55;box([4,2.2,3.4],[x,y,z],C.white);box([3.5,1.1,.06],[x,y+.05,z+1.73],C.amber);box([3.5,1.1,.06],[x,y+.05,z-1.73],C.cyan);box([4.3,.12,3.7],[x,y-1.1,z],C.steel);if(fine)for(const dx of [-1,0,1])box([.06,1.1,.09],[x+dx,y+.05,z+1.805],C.dark);}
    }
    if(kind==='research'){
-    for(const x of [-7,7])for(const z of [-5,5]){cyl(1.9,.3,[x,1.6,z],C.white,16);cyl(.9,2.4,[x,2.95,z],C.cyan,12);cyl(1.1,.18,[x,4.2,z],C.steel,12);box([2.6,1.0,.9],[x,2,z+2.8],C.white);box([2.2,.65,.12],[x,2.85,z+2.75],C.dark);if(fine)for(const k of [-.6,.6])cyl(.2,.6,[x+k,2.85,z+2.8],C.amber,8);}
+    for(const x of [-7,7])for(const z of [-5,5]){cyl(1.9,.3,[x,1.6,z],C.white,16);cyl(.9,2.4,[x,2.95,z],C.cyan,12);cyl(1.1,.18,[x,4.2,z],C.steel,12);box([2.6,1.0,.9],[x,2,z+2.8],C.white);box([2.2,.65,.12],[x,2.85,z+2.75],C.dark);if(fine)for(const k of [-.6,.6])cyl(.2,.4,[x+k,2.85,z+2.8],C.amber,8);}
    }
    if(kind==='power'){
     for(const x of [-7,7])for(const z of [-5,5]){cyl(1.5,3.6,[x,3.2,z],C.steel,16);cyl(1.6,.22,[x,5.1,z],C.amber,16);for(let k=0;k<(fine?8:4);k++)box([3.4,.12,3.4],[x,2+k*(fine?.35:.7),z],C.dark);box([1.2,1.4,1.2],[x+2.1,2.1,z],C.white);}
    }
    if(kind==='logistics'){
-    for(const x of [-7,7])for(const z of [-6,-3,3,6]){box([3,.16,2.3],[x,1.55,z],C.steel);for(const y of [2.1,3.25]){box([2.6,1,1.9],[x,y,z],y<3?C.white:C.amber);box([.16,1.04,1.96],[x-.85,y,z],C.dark);box([.16,1.04,1.96],[x+.85,y,z],C.dark);}}
+    for(const x of [-7,7])for(const z of [-6,-3,3,6]){box([3,.16,2.3],[x,1.55,z],C.steel);// Crate segments end at the dark bands, so band tops and ends never lie 2–3 cm over a crate face.
+    for(const y of [2.1,3.25]){const c=y<3?C.white:C.amber;box([1.54,1,1.9],[x,y,z],c);for(const s of [-1,1]){box([.37,1,1.9],[x+s*1.115,y,z],c);box([.16,1.04,1.96],[x+s*.85,y,z],C.dark);}}}
    }
-   if(fine)for(let i=0;i<32;i++){const a=i*Math.PI/16;box([.2,.16,.3],[13.6*Math.cos(a),1.5,13.6*Math.sin(a)],C.amber);}
+   // Studs sit half a step off the port axes, clear of the hallway end columns that stand at 13.5–14.5 m.
+   if(fine)for(let i=0;i<32;i++){const a=(i+.5)*Math.PI/16;box([.2,.16,.3],[13.6*Math.cos(a),1.5,13.6*Math.sin(a)],C.amber);}
   }
  }
  for(const [key,list] of bins){const g=mergeGeometries(list.map(x=>{x.deleteAttribute('uv');return x.index?x.toNonIndexed():x;}),false);g.deleteAttribute('uv');const m=new T.Mesh(mergeVertices(g),key==='GLASS'||(key==='SHELL'&&clearRole)?glass:mat);m.name=key;if(key==='FORK')root.getObjectByName('MOUNT_YAW').add(m);else if(key==='CRADLE')root.getObjectByName('CRADLE_PITCH').add(m);else root.add(m);for(const p of list)p.dispose();}

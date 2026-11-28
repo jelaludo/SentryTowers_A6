@@ -38,8 +38,8 @@ Measurements exclude the separately composed canonical MÖRK and Railgun referen
 | power | LOD0 | 11,670 | 8 | 552,592 |
 | power | LOD1 | 6,182 | 8 | 303,072 |
 | power | LOD2 | 2,254 | 1 | 111,188 |
-| logistics | LOD0 | 11,398 | 8 | 549,236 |
-| logistics | LOD1 | 6,102 | 8 | 314,692 |
+| logistics | LOD0 | 11,782 | 8 | 579,188 |
+| logistics | LOD1 | 6,486 | 8 | 344,644 |
 | logistics | LOD2 | 2,254 | 1 | 111,192 |
 | bridge_long | LOD0 | 1,988 | 2 | 94,032 |
 | bridge_long | LOD1 | 1,060 | 2 | 53,892 |
@@ -89,6 +89,6 @@ node tools/asset-pipeline/validate-dome-colony.mjs
 python3 tools/build-workshop-docs.py
 ```
 
-Validation checks all 24 plain files, hashes, bytes, triangle/draw counts, budgets, zero glTF errors/warnings, degenerate triangles, same-facing faces stacked within 3 cm at the port tunnels, foundation top and sentry deck, unique dot-free names, required nodes, socket transforms, cross-tier socket/bounds parity, zero baked building clips, sampled tank envelopes, stale defense-report hashes, all-tier mount/socket transforms, clear/blocked firing regressions, solid cutaway shells and mechanical deck clearance. Desktop Safari review covers rendering, crossing play/pause, aiming, LOD switching, disabled distance-tier shell controls and detailed cutaway inspection. The Blender preview was inspected. Mobile and in-game review remain pending.
+Validation checks all 24 plain files, hashes, bytes, triangle/draw counts, budgets, zero glTF errors/warnings, degenerate triangles, same-facing axis-aligned faces stacked within 3 cm anywhere in a module, unique dot-free names, required nodes, socket transforms, cross-tier socket/bounds parity, zero baked building clips, sampled tank envelopes, stale defense-report hashes, all-tier mount/socket transforms, clear/blocked firing regressions, solid cutaway shells and mechanical deck clearance. Desktop Safari review covers rendering, crossing play/pause, aiming, LOD switching, disabled distance-tier shell controls and detailed cutaway inspection. The Blender preview was inspected. Mobile and in-game review remain pending.
 
 Future work: art refinement, role-specific machinery, bridge seals and articulating modules, terrain/planet integration, D1–D3 damage states, construction animations, broader sentry compatibility and game-camera/reference-device profiling. Hand off this folder with the containing Git commit; generated GLBs are reproducible from the authored builder. Credit: Models by jelaludo.

@@ -42,8 +42,8 @@ The surface station still has exactly one vehicle hangar. New city scenery, conn
 
 | Composition | Unique source bytes | Visible triangles | Primitive draws | Model render triangles | Model render draws |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Master | 8,754,060 | 266,312 | 283 | 266,824 | 291 |
-| Game | 3,762,496 | 101,100 | 249 | 101,356 | 257 |
+| Master | 8,784,012 | 266,696 | 283 | 267,208 | 291 |
+| Game | 3,792,448 | 101,484 | 249 | 101,740 | 257 |
 
 The browser measures model-only rendering with culling and shadows disabled for comparison. Double-sided transparent bridge glass uses front/back passes, so rendered triangle/draw counts exceed source primitives. Actual shots cull offscreen city and spacecraft geometry; chapter render samples are recorded separately in `viewer-validation.json`. These are aggregate diorama counts, not a claim that the complete city meets a single-landmark budget. No FPS improvement is claimed.
 

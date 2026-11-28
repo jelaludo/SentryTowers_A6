@@ -1,5 +1,22 @@
 # Devlog
 
+## 28 November 2026 / Dome colony — remaining z-fighting fixes
+
+Removed the smaller stacked faces left after the previous fix. No dome or hallway file now has two same-facing faces within 3 cm of each other.
+
+- **Sentry cradle (every dome and tier):** the dark tray plate and the steel rails shared 4 cm strips of side and end faces. The plate now ends where the rails begin (2.08 m wide); the tray's outer width stays 2.4 m.
+- **Fork:** the base plate now spans between the arms (2.48 m) instead of running under them and flush with their outer faces.
+- **Logistics crates (LOD0, LOD1):** each crate is now three segments that end at its two dark bands, so the bands no longer stand 2–3 cm proud of crate faces. Logistics gains 384 triangles per tier; LOD1 is 6,486 triangles / 344,644 bytes, within budget.
+- **Research consoles (LOD0):** the amber knobs are 0.4 m tall instead of 0.6 m, so their ends sit 12.5 cm inside the panel's top and bottom.
+- **Habitat windows (LOD0):** the mullions moved in front of the amber pane.
+- **Hidden faces:** the core door now seats 10 cm into the floor, and hallway columns stand on their feet instead of sharing the feet's ground face.
+- **Hallway joints (LOD0):** a scan of every dome joined to both hallway lengths found that the amber floor studs on the port axes shared a face with each hallway's end column. The 32 studs moved half a step around the ring.
+- **Validation:** `validate-dome-colony.mjs` now checks every axis-aligned face in every module, hallways included, instead of only the ports, foundation and deck. It finds 536, 584 and 808 stacked faces on the original habitat, research and logistics LOD0, and 146, 194 and 418 after the previous fix. All 24 rebuilt files have none, and a scan of all face orientations agrees.
+- **Unchanged:** defense results and the 0.991 m deck clearance are identical. Draw calls are unchanged; only the logistics triangle counts and bytes change.
+- **Refreshed:** the downstream source records, both diorama viewer validations and previews, the composed-total README tables and the derived Blender scenes. All validators and viewer tests pass.
+
+Left as is: in assembled scenes, hallway feet sit partly inside the dome foundation, so their undersides share the ground plane with the foundation's underside. Both face down at ground level and cannot be seen from above ground.
+
 ## 28 November 2026 / Dome colony — z-fighting fixes at ports, foundation and sentry deck
 
 Fixed flickering surfaces in every dome. All six roles share this geometry; the clear habitat, biosphere and research shells expose the port floors.
@@ -13,13 +30,7 @@ Fixed flickering surfaces in every dome. All six roles share this geometry; the 
 - **Counts:** triangles fall by 50–162 per dome file and plain bytes by 5–11 KB; draw calls are unchanged and every budget passes. The README table is updated.
 - **Refreshed:** the defense report, plus the source records in Dome City, the elevator-city diorama, the space elevator and the STALHEART diorama; all their validators pass. The derived Blender review scenes and previews were regenerated.
 
-Pending: the same scan still finds small exact or near overlaps elsewhere, unchanged:
-
-- the sentry cradle's dark tray plate and steel rails share 4 cm strips of side and end faces, on every dome and tier;
-- fork plate and arm faces that share a colour or face down under the deck (not visible);
-- logistics crate dividers stand 2–3 cm proud of the crates (LOD0 and LOD1);
-- research console knobs sit 2.5 cm below the panel top (LOD0);
-- habitat window-mullion tops (LOD0, a few square centimetres).
+The smaller overlaps the same scan found are fixed in the entry above.
 
 ## 26 November 2026 / TAKAASHI-02 — braided-actuator spider crab variant
 

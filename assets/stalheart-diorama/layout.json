@@ -397,7 +397,7 @@
           "lod": 0,
           "damage_level": 0,
           "bytes": 549448,
-          "sha256": "2c3387a2104810670af365318685b08ee18900b6ba5bb7a5b9d731825e81468c",
+          "sha256": "557a63f3ca130d34d2da8196d9943c7f91a9193f09399976ab2c6eaa61e5847e",
           "triangles": 11398,
           "draw_calls": 8,
           "bounds": {
@@ -754,7 +754,7 @@
           "lod": 1,
           "damage_level": 0,
           "bytes": 292440,
-          "sha256": "9dcfc57cfd6eae5c6b8e1243ee40f31a95ea82fd847bb3bdc7fb7e29d6ae4783",
+          "sha256": "c3b7a9daff29fa2ba94437c47f5b81aa0c06527bfa9e46f8d6fda880f2923031",
           "triangles": 5814,
           "draw_calls": 8,
           "bounds": {

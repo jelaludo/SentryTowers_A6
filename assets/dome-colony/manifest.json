@@ -76,7 +76,7 @@
       "damage_level": 0,
       "static": false,
       "bytes": 655688,
-      "sha256": "5c94546af039a29034ae2ca801fd340fb829bbab19b80232bf3912fd190e33f0",
+      "sha256": "709212a0fac67806b8ab3501bd57624a8ca0f1f6b59213d75d34faee01d5ce06",
       "triangles": 12022,
       "draw_calls": 8,
       "plot_m": [
@@ -201,7 +201,7 @@
       "damage_level": 0,
       "static": false,
       "bytes": 354904,
-      "sha256": "ca68f524f09ab347ead18738366ee3f27caf8743ceeafceb08fd74b4e54dfe7f",
+      "sha256": "d841ef167ffbb0ef95934e53815408f97f24e4f3612699d480b2d3f65b55f2a3",
       "triangles": 6246,
       "draw_calls": 8,
       "plot_m": [
@@ -326,7 +326,7 @@
       "damage_level": 0,
       "static": true,
       "bytes": 104052,
-      "sha256": "d9f3ab62116cbc59498780ecf9816fd3ded81f1fb7bc5ae7c17319ae44211a1b",
+      "sha256": "52cae267b1054a2f6efd29baf96befbca7cdfd7bc19ab9e85a930c4a9c4cd903",
       "triangles": 2126,
       "draw_calls": 1,
       "plot_m": [
@@ -451,7 +451,7 @@
       "damage_level": 0,
       "static": false,
       "bytes": 509548,
-      "sha256": "e328b21e6603200359c8e19d9d9a5d65378e947269e74147b631178aa998b87a",
+      "sha256": "1d99dee74c1d79c2bfd22def09a9fd46ceb097691cb5d2689f3bc40d0eb98c18",
       "triangles": 10742,
       "draw_calls": 8,
       "plot_m": [
@@ -576,7 +576,7 @@
       "damage_level": 0,
       "static": false,
       "bytes": 281728,
-      "sha256": "62c4956e505106a1a301ccfe97ba146d6c892f2ab41bf7668b21761aec775a77",
+      "sha256": "2b5895eb5ce0dc0787e419b8b9dc6595f9cc4e3190f2e0a7cf96c886aa2219cd",
       "triangles": 5606,
       "draw_calls": 8,
       "plot_m": [
@@ -701,7 +701,7 @@
       "damage_level": 0,
       "static": true,
       "bytes": 104052,
-      "sha256": "192895de06bc2957359f7742c8d50104a679a2de70718a6ba98e18db0614a2f6",
+      "sha256": "4441a92b24673a563941362cf77d7a5a6b5bce6671b2a26a7c7ebaa2887241ef",
       "triangles": 2126,
       "draw_calls": 1,
       "plot_m": [
@@ -826,7 +826,7 @@
       "damage_level": 0,
       "static": false,
       "bytes": 549448,
-      "sha256": "2c3387a2104810670af365318685b08ee18900b6ba5bb7a5b9d731825e81468c",
+      "sha256": "557a63f3ca130d34d2da8196d9943c7f91a9193f09399976ab2c6eaa61e5847e",
       "triangles": 11398,
       "draw_calls": 8,
       "plot_m": [
@@ -951,7 +951,7 @@
       "damage_level": 0,
       "static": false,
       "bytes": 292440,
-      "sha256": "9dcfc57cfd6eae5c6b8e1243ee40f31a95ea82fd847bb3bdc7fb7e29d6ae4783",
+      "sha256": "c3b7a9daff29fa2ba94437c47f5b81aa0c06527bfa9e46f8d6fda880f2923031",
       "triangles": 5814,
       "draw_calls": 8,
       "plot_m": [
@@ -1076,7 +1076,7 @@
       "damage_level": 0,
       "static": true,
       "bytes": 111188,
-      "sha256": "e7136626e51ae0af71c21a2308d657606fcd24d09daa1985aa3bf670e30d983e",
+      "sha256": "3e80d9fd2c133f03002548034c7c94893351b47b25d3e513dc0f67f46c636758",
       "triangles": 2254,
       "draw_calls": 1,
       "plot_m": [
@@ -1201,7 +1201,7 @@
       "damage_level": 0,
       "static": false,
       "bytes": 543592,
-      "sha256": "b6bacb254a5f06bbcf931eeecccaea57a7bfd0db4a5d0c367f42172d2760482d",
+      "sha256": "ea504888f320f5413f15b2c2d4bb110f5fdba9adec6c40fb6a5682401956e471",
       "triangles": 11718,
       "draw_calls": 8,
       "plot_m": [
@@ -1326,7 +1326,7 @@
       "damage_level": 0,
       "static": false,
       "bytes": 297720,
-      "sha256": "6145987da2e8fb6912bd8004c37616f1378b765e9be5c91fd3fa959ad9655b2c",
+      "sha256": "754500e079dd13147ff9a613d20529b4c319225a74ad320e222c77416cf94570",
       "triangles": 6166,
       "draw_calls": 8,
       "plot_m": [
@@ -1451,7 +1451,7 @@
       "damage_level": 0,
       "static": true,
       "bytes": 111192,
-      "sha256": "8aaf2b94eaea150d542b334020a529d82f0c655aca698418b69790ea5486dbe6",
+      "sha256": "174c071337f2d0b513049c0378b50cf6c759f86af68f33ba9a95a76dc9afbb0c",
       "triangles": 2254,
       "draw_calls": 1,
       "plot_m": [
@@ -1576,7 +1576,7 @@
       "damage_level": 0,
       "static": false,
       "bytes": 552592,
-      "sha256": "42adf7e432b91db43638107b1349da9769640e6c049fe8e74b306c97476f148c",
+      "sha256": "8fe431757416b7ba684cb8f0a20ccc84bfe49116cd77aa53950c795a5e756b0c",
       "triangles": 11670,
       "draw_calls": 8,
       "plot_m": [
@@ -1701,7 +1701,7 @@
       "damage_level": 0,
       "static": false,
       "bytes": 303072,
-      "sha256": "1adfb10f3eddbf7544ffb9cbc6064db78d466cc08b09e337bc0ef6e1b7733807",
+      "sha256": "5daf47e4ee033090f8dc950c03c27e5aa66148b0d086d0b7e246dd58bc52c8b4",
       "triangles": 6182,
       "draw_calls": 8,
       "plot_m": [
@@ -1826,7 +1826,7 @@
       "damage_level": 0,
       "static": true,
       "bytes": 111188,
-      "sha256": "6864aa90af1356529c744857dffa299294bd95f5bd6801fb253208e1d8182a8b",
+      "sha256": "27094899cf48e303a8f7fcd5d4a6dc02075b353f609578a07d8ac49f9abb046a",
       "triangles": 2254,
       "draw_calls": 1,
       "plot_m": [
@@ -1950,9 +1950,9 @@
       "lod": 0,
       "damage_level": 0,
       "static": false,
-      "bytes": 549236,
-      "sha256": "1de7c3dcdbd4a87a21eadfa81d1222d67d8317438618e614fa0af5c3ae3f925c",
-      "triangles": 11398,
+      "bytes": 579188,
+      "sha256": "cd08322dca3ddd4a900c9ce07823707613827dad08dc316a97b08d1683021573",
+      "triangles": 11782,
       "draw_calls": 8,
       "plot_m": [
         30,
@@ -2075,9 +2075,9 @@
       "lod": 1,
       "damage_level": 0,
       "static": false,
-      "bytes": 314692,
-      "sha256": "ea27236c221689ffa2b9d21339cf3a934e96acca9344555cec39d58337b08e1a",
-      "triangles": 6102,
+      "bytes": 344644,
+      "sha256": "51674588db78f71d9f28a6ff5a3f56c7fc314fa4ab2acd719d20ff10b10c3460",
+      "triangles": 6486,
       "draw_calls": 8,
       "plot_m": [
         30,
@@ -2201,7 +2201,7 @@
       "damage_level": 0,
       "static": true,
       "bytes": 111192,
-      "sha256": "6a132c6e15dd717dee5e9e5a15aa189b7f195407d0f40ca0910671396f30213c",
+      "sha256": "ea7f5f50a6f78434930be9a3c1ead7778d683ded8142d99431cd473726aefe25",
       "triangles": 2254,
       "draw_calls": 1,
       "plot_m": [
@@ -2326,7 +2326,7 @@
       "damage_level": 0,
       "static": true,
       "bytes": 68632,
-      "sha256": "cd55b1f854e8235b275aa5fd21dfe929a6e7e2210eded45422a5eb55bf51e0bd",
+      "sha256": "d1d22373ffce81b1167464cb0411b3d94b5068031daeb7630cad4e8ae50c3933",
       "triangles": 1428,
       "draw_calls": 2,
       "plot_m": [
@@ -2395,7 +2395,7 @@
       "damage_level": 0,
       "static": true,
       "bytes": 39240,
-      "sha256": "5ec93ef4019d4bd2166244dcaa387d6f2175b3b3a13447ce6c7faee119ae99fe",
+      "sha256": "1ebef1abb7668d420e53704f0a3b48a70372de51d6a35bb46f524d707ab86e4f",
       "triangles": 756,
       "draw_calls": 2,
       "plot_m": [
@@ -2464,7 +2464,7 @@
       "damage_level": 0,
       "static": true,
       "bytes": 36800,
-      "sha256": "791b09a6f36a6c4a742956a41ea1acf7f7427f945a77e2b0bffe3a22aa4d0560",
+      "sha256": "f33a17142a38fcf2a7b27086cb6dcc434ccf1e41dc75396ae3de6b0f0bc3ef6e",
       "triangles": 740,
       "draw_calls": 1,
       "plot_m": [
@@ -2533,7 +2533,7 @@
       "damage_level": 0,
       "static": true,
       "bytes": 94032,
-      "sha256": "e996766494a316182709b45105f0c4840560f85e4df4afd47efa423db37ee731",
+      "sha256": "307179de7a56987bd4d895e808ef1ff82e7dc8a92fb75eac1d1eb93e6387ce71",
       "triangles": 1988,
       "draw_calls": 2,
       "plot_m": [
@@ -2602,7 +2602,7 @@
       "damage_level": 0,
       "static": true,
       "bytes": 53892,
-      "sha256": "6f136c45bc1b6bb2004231e72efe1e36a6a1688fb8ddda1f67775b5047395759",
+      "sha256": "05f9c7ee9d002cec647c55877eee3e9b12ea4d219fb672c7913b60b9fe1c834e",
       "triangles": 1060,
       "draw_calls": 2,
       "plot_m": [
@@ -2671,7 +2671,7 @@
       "damage_level": 0,
       "static": true,
       "bytes": 51448,
-      "sha256": "e0ca7a4e0d964037d19b4b2a61dcb0d9d9f51e59ed8af7a9632829a022fe1d04",
+      "sha256": "dae2ad2bd09f052a9b6b237a5d9aa7e9da7eeda7a49f35680c86865522134504",
       "triangles": 1044,
       "draw_calls": 1,
       "plot_m": [

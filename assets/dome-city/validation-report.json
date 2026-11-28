@@ -3,17 +3,17 @@
   "tiers": [
     {
       "lod": 0,
-      "triangles": 253904,
+      "triangles": 254672,
       "draw_calls": 462,
-      "unique_model_bytes": 7484776,
+      "unique_model_bytes": 7514728,
       "unique_files": 22,
       "instances": 55
     },
     {
       "lod": 1,
-      "triangles": 128752,
+      "triangles": 129520,
       "draw_calls": 350,
-      "unique_model_bytes": 4940584,
+      "unique_model_bytes": 4970536,
       "unique_files": 22,
       "instances": 55
     },

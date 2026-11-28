@@ -1339,9 +1339,9 @@
     "maximum_max_clear_depression_deg": 68
   },
   "source_sha256": {
-    "biosphere_d0_lod0.glb": "5c94546af039a29034ae2ca801fd340fb829bbab19b80232bf3912fd190e33f0",
-    "fabrication_d0_lod0.glb": "e328b21e6603200359c8e19d9d9a5d65378e947269e74147b631178aa998b87a",
-    "bridge_d0_lod0.glb": "cd55b1f854e8235b275aa5fd21dfe929a6e7e2210eded45422a5eb55bf51e0bd",
+    "biosphere_d0_lod0.glb": "709212a0fac67806b8ab3501bd57624a8ca0f1f6b59213d75d34faee01d5ce06",
+    "fabrication_d0_lod0.glb": "1d99dee74c1d79c2bfd22def09a9fd46ceb097691cb5d2689f3bc40d0eb98c18",
+    "bridge_d0_lod0.glb": "d1d22373ffce81b1167464cb0411b3d94b5068031daeb7630cad4e8ae50c3933",
     "../sentries/lod1/railgun_t3_d0.glb": "ee3bcf50556e47b645ab835e751e56c471819f6d9af7f1aa95c66950dd84546e"
   }
 }
